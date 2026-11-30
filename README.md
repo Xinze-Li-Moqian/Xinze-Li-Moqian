@@ -7,10 +7,6 @@ Advisors: [Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/) and [Vitali 
 
 **English** · [简体中文](README.zh-CN.md)
 
-### Experience
-
-- Researcher, [hLevel](https://hlevel.ai/) · Jul 2026 – Sep 2026 · AI & Formal Verification
-
 ### Publications
 
 - [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694), with Bruno Staffa. *Transactions of the American Mathematical Society*.
@@ -27,7 +23,3 @@ Advisors: [Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/) and [Vitali 
   - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/slides/aps1053#/talk1) · December 1, 2026
   - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/slides/aps1053#/talk2) · December 8, 2026
   - Slides: [APS1053Slides](https://github.com/Xinze-Li-Moqian/APS1053Slides)
-
-### Communities
-
-[CloK](https://www.clok.tech/) · [Varifold](https://varifold-lab.github.io/) · [Indeed Intelligence](https://indeed-lab.github.io/) · [Slow Research](https://slow-research.github.io/)

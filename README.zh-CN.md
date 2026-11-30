@@ -7,10 +7,6 @@
 
 [English](README.md) · **简体中文**
 
-### 经历
-
-- 研究员，[hLevel](https://hlevel.ai/) · 2026 年 7 月 – 9 月 · AI 与形式化验证
-
 ### 论文
 
 - [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*。
@@ -27,7 +23,3 @@
   - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/slides/aps1053#/talk1) · 2026 年 12 月 1 日
   - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/slides/aps1053#/talk2) · 2026 年 12 月 8 日
   - 幻灯片代码：[APS1053Slides](https://github.com/Xinze-Li-Moqian/APS1053Slides)
-
-### 社区
-
-[CloK](https://www.clok.tech/) · [Varifold](https://varifold-lab.github.io/) · [Indeed Intelligence](https://indeed-lab.github.io/) · [Slow Research](https://slow-research.github.io/)
