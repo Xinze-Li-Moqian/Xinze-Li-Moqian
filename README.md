@@ -9,8 +9,6 @@ Advisors: [Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/) and [Vitali 
 
 ## Research Focus
 
-I care about how the development of AI will reshape human society.
-
 - 2023 – 2024 · Geometric analysis, geometric measure theory, and minimal surfaces.
 - 2025 – 2026 · AI for mathematics and formal verification in Lean 4.
 - 2026 – present · AI safety, RSI in software & hardware.
