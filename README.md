@@ -18,8 +18,8 @@ Advisors: [Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/) and [Vitali 
 
 ### Learning · Fall 2026
 
-- [Mathematics for AI Safety](https://www.fields.utoronto.ca/activities/26-27/SGC-safety) (MAT1510), Fields Institute. With thanks to Yevgeny Liokumovich.
-- Case Studies in AI in Finance (APS1053), University of Toronto. With thanks to Sabatino Costanzo and Loren Trigo.
+- [Mathematics for AI Safety](https://www.fields.utoronto.ca/activities/26-27/SGC-safety) (MAT1510), Fields Institute. Instructor: Yevgeny Liokumovich.
+- Case Studies in AI in Finance (APS1053), University of Toronto. Instructors: Sabatino Costanzo and Loren Trigo.
   - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/slides/aps1053#/talk1) · December 1, 2026
   - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/slides/aps1053#/talk2) · December 8, 2026
   - Slides: [APS1053Slides](https://github.com/Xinze-Li-Moqian/APS1053Slides)
