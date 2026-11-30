@@ -1,78 +1,33 @@
-<img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/moqian-studio-welcome.png" width="100%" alt="欢迎来到 Moqian-Studio。Building · Learning · Growing Communities。墨謙 · Moqian，名字旁的地山謙卦以蓝色标示唯一的阳爻。" />
+# 李昕泽（墨谦）· Xinze (Moqian) Li
 
-# [墨謙 · Moqian](https://lixinze.xyz/)
+多伦多大学数学系博士候选人 · 2023 年至今\
+导师：[Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/)、[Vitali Kapovitch](https://www.math.utoronto.ca/vtk/)
 
-<p>
-<a href="https://join.slack.com/t/moqian/shared_invite/zt-4do3ky6f6-WRFbRrBcoj4gAl4UbaA7ug" title="Slack"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/slack.svg" width="28" height="28" align="absmiddle" alt="Slack" /></a>
-&emsp;
-<a href="https://www.linkedin.com/in/lixinze/" title="LinkedIn"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/linkedin.png" width="33" height="28" align="absmiddle" alt="LinkedIn" /></a>
-&emsp;
-<a href="https://x.com/xinzelimoqian" title="X"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/x.png" width="28" height="28" align="absmiddle" alt="X" /></a>
-</p>
+[lixinze.xyz](https://lixinze.xyz/) · [LinkedIn](https://www.linkedin.com/in/lixinze/)
 
-[English](https://github.com/Xinze-Li-Moqian/Xinze-Li-Moqian/blob/main/README.md) · **简体中文**
+[English](README.md) · **简体中文**
 
-我是**墨謙 · Moqian（Xinze Li）**，多伦多大学博士生。
+### 经历
 
-- **边做边学：我在动手构建的过程中学习。**
-- **帮助社区建立与成长，让大家一起做事。**
+- 研究员，[hLevel](https://hlevel.ai/) · 2026 年 7 月 – 9 月 · AI 与形式化验证
 
-想一起合作，欢迎通过 [Slack](https://join.slack.com/t/moqian/shared_invite/zt-4do3ky6f6-WRFbRrBcoj4gAl4UbaA7ug)、[X](https://x.com/xinzelimoqian)、[LinkedIn](https://www.linkedin.com/in/lixinze/) 或邮箱联系我。**Slack 是我的个人 studio**，我会在里面更新不同方向的工作。
+### 论文
 
----
+- [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*。
 
-<sub>01 / 兴趣</sub>
+### 预印本与讲义
 
-## 探索。
+- [The Network Structure of Mathlib](https://arxiv.org/abs/2604.24797)，与 Nanyun Peng、Simone Severini、Patrick Shafto 合作。arXiv:2604.24797。
+- [Lecture Notes on Comparison Geometry](https://arxiv.org/abs/2404.09792)。arXiv:2404.09792。
 
-- **纯数学**：作为多伦多大学的数学博士生，我主要关注极小曲面与几何分析。
-- **形式化验证与 Lean 4**：Lean 4 是我使用最多的语言，我尝试用它构建和表达一切。
+### 课程 · 2026 秋
 
----
+- [Mathematics for AI Safety](https://www.fields.utoronto.ca/activities/26-27/SGC-safety)（MAT1510），Fields Institute。感谢 Yevgeny Liokumovich。
+- Case Studies in AI in Finance（APS1053），多伦多大学。感谢 Sabatino Costanzo 和 Loren Trigo。
+  - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/slides/aps1053#/talk1) · 2026 年 12 月 1 日
+  - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/slides/aps1053#/talk2) · 2026 年 12 月 8 日
+  - 幻灯片代码：[APS1053Slides](https://github.com/Xinze-Li-Moqian/APS1053Slides)
 
-<sub>02 / 边学边做</sub>
+### 社区
 
-## Learning & Building.
-
-**[UDL — 深度学习 ↗](https://github.com/Xinze-Li-Moqian/UDL)**
-
-我以《Understanding Deep Learning》为主线学习深度学习，把理论整理为 Lean 4 定义、部分结果的形式化证明和可运行示例。边学边做，持续开源。
-
----
-
-<sub>03 / 社区</sub>
-
-## 帮助社区成长。
-
-| 社区 | 主题 |
-| :--- | :--- |
-| <img src="https://avatars.githubusercontent.com/u/259413392?v=4&amp;s=48" width="20" height="20" align="absmiddle" alt="CloK 标志" /> &ensp; [CloK](https://www.clok.tech/) | 数学知识 · 探索工具 |
-| <img src="https://avatars.githubusercontent.com/u/331409699?v=4&amp;s=48" width="20" height="20" align="absmiddle" alt="Varifold 标志" /> &ensp; [Varifold](https://varifold-lab.github.io/) | AI 安全 · 去中心化智能 |
-| <img src="https://avatars.githubusercontent.com/u/340565723?v=4&amp;s=48" width="20" height="20" align="absmiddle" alt="Indeed Intelligence 标志" /> &ensp; [Indeed Intelligence](https://indeed-lab.github.io/) | 算法 · 优化 · AI 安全 |
-| <img src="https://avatars.githubusercontent.com/u/344167474?v=4&amp;s=48" width="20" height="20" align="absmiddle" alt="Slow Research 标志" /> &ensp; [Slow Research](https://slow-research.github.io/) | 科研工具 · 未完成的想法 · 幽默 |
-
----
-
-<sub>04 / 日常</sub>
-
-## 一点一点做下去。
-
-<a href="https://github.com/Xinze-Li-Moqian?tab=overview"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/contributions.svg" width="100%" alt="最近一年的 GitHub 立体贡献日历；方块高度对应每天的贡献数量" /></a>
-
-<sub>根据公开的 GitHub 贡献日历生成。[它是怎么做的 ↗](https://github.com/Xinze-Li-Moqian/Xinze-Li-Moqian/blob/main/docs/contributions.md)</sub>
-
----
-
-## 一起做点什么。
-
-你正在做什么，又在哪一步需要有人一起想想？
-
-欢迎带着一个项目、一个问题，或一个社区的想法来聊。我尤其关心怎么让第一次参与变得容易：一份更清楚的解释、一个好用的工具，或一个能让大家一起动手的问题。
-
-<p>
-<a href="https://join.slack.com/t/moqian/shared_invite/zt-4do3ky6f6-WRFbRrBcoj4gAl4UbaA7ug" title="Slack"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/slack.svg" width="28" height="28" align="absmiddle" alt="Slack" /></a>
-&emsp;
-<a href="https://www.linkedin.com/in/lixinze/" title="LinkedIn"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/linkedin.png" width="33" height="28" align="absmiddle" alt="LinkedIn" /></a>
-&emsp;
-<a href="https://x.com/xinzelimoqian" title="X"><img src="https://raw.githubusercontent.com/Xinze-Li-Moqian/Xinze-Li-Moqian/main/assets/social/x.png" width="28" height="28" align="absmiddle" alt="X" /></a>
-</p>
+[CloK](https://www.clok.tech/) · [Varifold](https://varifold-lab.github.io/) · [Indeed Intelligence](https://indeed-lab.github.io/) · [Slow Research](https://slow-research.github.io/)
