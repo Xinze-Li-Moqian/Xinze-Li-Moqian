@@ -7,20 +7,14 @@
 
 [English](README.md) · **简体中文**
 
-## 研究方向
+### 研究方向
 
 - 2023 – 2024 · 几何分析、几何测度论与极小曲面。
+  - [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*，2023。
+  - [Lecture Notes on Comparison Geometry](https://arxiv.org/abs/2404.09792)。arXiv:2404.09792，2024。
 - 2025 – 2026 · AI for Math 与 Lean 4 形式化验证。
+  - [The Network Structure of Mathlib](https://arxiv.org/abs/2604.24797)，与 Nanyun Peng、Simone Severini、Patrick Shafto 合作。arXiv:2604.24797，2026。
 - 2026 年至今 · AI 安全，软件与硬件中的 RSI。
-
-### 论文
-
-- [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*，2023。
-
-### 预印本与讲义
-
-- [The Network Structure of Mathlib](https://arxiv.org/abs/2604.24797)，与 Nanyun Peng、Simone Severini、Patrick Shafto 合作。arXiv:2604.24797，2026。
-- [Lecture Notes on Comparison Geometry](https://arxiv.org/abs/2404.09792)。arXiv:2404.09792，2024。
 
 ### 课程 · 2026 秋
 
