@@ -17,12 +17,12 @@
 
 ### 论文
 
-- [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*。
+- [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*，2023。
 
 ### 预印本与讲义
 
-- [The Network Structure of Mathlib](https://arxiv.org/abs/2604.24797)，与 Nanyun Peng、Simone Severini、Patrick Shafto 合作。arXiv:2604.24797。
-- [Lecture Notes on Comparison Geometry](https://arxiv.org/abs/2404.09792)。arXiv:2404.09792。
+- [The Network Structure of Mathlib](https://arxiv.org/abs/2604.24797)，与 Nanyun Peng、Simone Severini、Patrick Shafto 合作。arXiv:2604.24797，2026。
+- [Lecture Notes on Comparison Geometry](https://arxiv.org/abs/2404.09792)。arXiv:2404.09792，2024。
 
 ### 课程 · 2026 秋
 
