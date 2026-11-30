@@ -7,6 +7,14 @@
 
 [English](README.md) · **简体中文**
 
+## 研究方向
+
+我关注人工智能的发展将如何重塑人类社会。
+
+- 2023 – 2024 · 几何分析、几何测度论与极小曲面。
+- 2025 – 2026 · AI for Math 与 Lean 4 形式化验证。
+- 2026 年至今 · AI 安全，软件与硬件中的 RSI。
+
 ### 论文
 
 - [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694)，与 Bruno Staffa 合作。*Transactions of the American Mathematical Society*。

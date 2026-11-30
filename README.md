@@ -7,6 +7,14 @@ Advisors: [Yevgeny Liokumovich](https://www.math.toronto.edu/ylio/) and [Vitali 
 
 **English** · [简体中文](README.zh-CN.md)
 
+## Research Focus
+
+I care about how the development of AI will reshape human society.
+
+- 2023 – 2024 · Geometric analysis, geometric measure theory, and minimal surfaces.
+- 2025 – 2026 · AI for mathematics and formal verification in Lean 4.
+- 2026 – present · AI safety, RSI in software & hardware.
+
 ### Publications
 
 - [On the equidistribution of closed geodesics and geodesic nets](https://arxiv.org/abs/2205.13694), with Bruno Staffa. *Transactions of the American Mathematical Society*.
