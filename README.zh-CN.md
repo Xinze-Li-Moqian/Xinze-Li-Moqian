@@ -20,6 +20,6 @@
 
 - [Mathematics for AI Safety](https://www.fields.utoronto.ca/activities/26-27/SGC-safety)（MAT1510），Fields Institute。授课：Yevgeny Liokumovich。
 - Case Studies in AI in Finance（APS1053），多伦多大学。授课：Sabatino Costanzo、Loren Trigo。
-  - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/slides/aps1053#/talk1) · 2026 年 12 月 1 日
-  - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/slides/aps1053#/talk2) · 2026 年 12 月 8 日
-  - 幻灯片代码：[APS1053Slides](https://github.com/Xinze-Li-Moqian/APS1053Slides)
+  - [LLM Agents in Finance: Orchestration, Training, Evaluation](https://lixinze.xyz/presentations#/talk1) · 2026 年 12 月 1 日
+  - [DSL-based Factor Mining in Crypto Markets](https://lixinze.xyz/presentations#/talk2) · 2026 年 12 月 8 日
+  - 幻灯片代码：[Presentations](https://github.com/Xinze-Li-Moqian/Presentations)
